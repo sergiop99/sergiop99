@@ -4,7 +4,7 @@
 
 🔗 **Portfolio:** [sergiopereyra-dev.vercel.app](https://sergiopereyra-dev.vercel.app/)
 
-I don’t just write code; I solve business problems through engineering. With over **$400K+ earned on Upwork** and a **98% Job Success Score**, I help founders scale from MVP to high-traffic platforms handling **50K+ concurrent users**.
+I don’t just write code; I solve business problems through engineering. With over **$400K+ earned on Upwork** and a **100% Job Success Score**, I help founders scale from MVP to high-traffic platforms handling **50K+ concurrent users**.
 
 ---
 
@@ -38,8 +38,6 @@ I lead projects personally (EST timezone alignment) and scale with my vetted tea
 ---
 
 ## 📅 Availability & Consultation
-
-Currently accepting **1-2 select projects for Q1 2026**.
 
 * **Need a Strategy Call?** [Book a 30-min Zoom Meeting]
 * **Free Audit:** I offer free performance/SEO audits for qualified projects.
