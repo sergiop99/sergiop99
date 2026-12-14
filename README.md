@@ -1,6 +1,8 @@
-# 🌏 Sergio Pereyra | Senior Full-Stack Engineer & Upwork Expert Partner
+# 🌏 Sergio Pereyra | Fractional CTO & Technical PM
 
-**Building revenue-focused web applications with co-founder-level strategy.**
+**Fractional CTO and technical PM helping startups take their MVP to scale.**
+
+🔗 **Portfolio:** [sergiopereyra-dev.vercel.app](https://sergiopereyra-dev.vercel.app/)
 
 I don’t just write code; I solve business problems through engineering. With over **$400K+ earned on Upwork** and a **98% Job Success Score**, I help founders scale from MVP to high-traffic platforms handling **50K+ concurrent users**.
 
