@@ -48,4 +48,4 @@ I lead projects personally (EST timezone alignment) and scale with my vetted tea
 
 * **Upwork:** https://www.upwork.com/freelancers/~01c3d3c26484fa3d2a?referrer_url_path=%2Fnx%2Fsearch%2Ftalent%2Fdetails%2F~01c3d3c26484fa3d2a%2Fprofile
 * **Portfolio:** https://sergiopereyra-dev.vercel.app/
-* **Linkedin** https://www.linkedin.com/in/serginhophp/
+* **LinkedIn:** https://www.linkedin.com/in/sergiopereyradev
